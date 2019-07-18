@@ -3,3 +3,5 @@ Solongでは、数値を10進数の各桁を一つのByteに保存し、ArrayLis
 ## Solongの主なメソッドとフィールドの説明
 * ArrayList<Byte> value各桁の数値を保存する。
 * int getR() valueが表す数値をint型で返す。大きな数値だったらもちろんエラーになる。
+* String getValueByString() valueが表す数値をString型で返す。大きな数値でも大丈夫だね。
+* ArrayList<Byte> disposeKuriagari(int[]value) 引数のvalueにある数に対し繰り上がり処理を行う。
