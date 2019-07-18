@@ -5,3 +5,6 @@ Solongでは、数値を10進数の各桁を一つのByteに保存し、ArrayLis
 * int getR() valueが表す数値をint型で返す。大きな数値だったらもちろんエラーになる。
 * String getValueByString() valueが表す数値をString型で返す。大きな数値でも大丈夫だね。
 * ArrayList<Byte> disposeKuriagari(int[]value) 引数のvalueにある数に対し繰り上がり処理を行う。
+### disposeKuriagariの説明
+足し算の筆算を仮定する。足した結果、例えばその桁の数が24になった場合、一つ左の桁に2を渡し、自分の桁を4にする。
+<br>一般化すると、自分の桁の数が __x__ となっていた場合、一つ左の桁に __floor(x/10)__ を加算し自分の桁を __x%10__ にする。
