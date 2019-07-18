@@ -1,0 +1,1 @@
+SolongMultiplyerはSolong同士を掛ける。インド式計算をイメージした。
